@@ -1,0 +1,34 @@
+DISH|Beef Wellington|RM120.00
+DISH|Lobster Thermidor|RM180.00
+DISH|Foie Gras with Fig Compote|RM90.00
+DISH|Truffle Risotto|RM126.00
+DISH|Oysters Rockefeller|RM88.00
+DISH|Peking Duck|RM193.00
+DISH|Caviar with Blinis|RM430.00
+DISH|Coq au Vin|RM100.00
+DISH|Tournedos Rossini|RM168.00
+DRINKS|Champagne-per glass|RM34.00
+DRINKS|Red Wine (Cabernet Sauvignon)-per bottle|RM350.00
+DRINKS|White Wine (Chardonnay)Craft-per bottle|RM320.00
+DRINKS|Cocktails-per glass|RM22.00
+DRINKS|Non-Alcoholic Mocktails-per glass|RM20.00
+DISH|Grilled Filet Mignon|RM54.00
+DISH|Pan-Seared Sea Bass|RM68.00
+DISH|Lobster Risotto|RM98.00
+DISH|Truffle Pasta with Wild Mushrooms|RM37.00
+DISH|Roasted Rack of Lamb|RM66.00
+DISH|Foie Gras with Balsamic Reduction|RM30.00
+DISH|Herb-Crusted Salmon with Lemon Beurre Blanc|RM45.00
+DISH|Duck Confit with Cherry Gastrique|RM56.00
+DISH|Vegetable Wellington with Port Wine Sauce|RM102.00
+DISH|Tournedos Rossini|RM78.00
+DESSERT|Crème Brûlée|RM20.00
+DESSERT|Chocolate Lava Cake|RM25.00
+DESSERT|Tiramisu|RM30.00
+DESSERT|Lemon Tart|RM22.00
+DESSERT|Raspberry Panna Cotta|RM28.00
+DESSERT|Apple Pie with Vanilla Ice Cream|RM35.00
+DESSERT|Strawberry Cheesecake|RM32.00
+DESSERT|Mango Mousse|RM26.00
+DESSERT|Pistachio Soufflé|RM40.00
+DESSERT|Baked Alaska|RM45.00
